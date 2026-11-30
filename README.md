@@ -5,7 +5,7 @@ Our entry for **Hack South West 2025** (Data 4 Good).
 Around 1.2 million people die in traffic accidents every year. We wanted to see what the data says about when and how crashes cause injuries, and make it something anyone can explore.
 
 ## What we built
-- **Data exploration:** about 209,000 recorded crashes (time, weather, road, lighting, traffic controls, injuries, causes). [Add the dataset name and link.]
+- **Data exploration:** about 209,000 recorded crashes (time, weather, road, lighting, traffic controls, injuries, causes).
 - **Model comparison:** we compared a random forest, a neural network and a linear SVM for predicting injuries from crash conditions, using 4-fold cross-validation. The random forest had by far the lowest error and trained fastest, so we went with it. See `model_comparison.ipynb`.
 - **Forecast:** a 30-day forecast of daily accident counts using Prophet. It shows a weekly pattern, with peaks around Fridays and Saturdays.
 - **Web app:** a Streamlit front end and Flask API. You enter a city, the hour, the day and the road conditions, and it pulls live weather and returns the chance that a crash involves an injury (Low, Medium or High).
