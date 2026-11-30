@@ -42,7 +42,7 @@ streamlit run app.py
 ```
 
 ## My contribution
-I managed the project side for our team of 3: I set the scope and plan, split the work into tasks on a whiteboard and assigned them, ran a quick check that the app worked as expected, and designed the final presentation. The code was written mainly by two teammates: Grace Murugappan (ML and data) and Joshua Masih (website).
+I managed the project side for our team of 5: I set the scope and plan, split the work into tasks on a whiteboard and assigned them, ran a quick check that the app worked as expected, and designed the final presentation. The code was written mainly by two teammates: Grace Murugappan (ML and data) and Joshua Masih (website).
 
 ## Where it stands
 This is a hackathon prototype built in a weekend.
